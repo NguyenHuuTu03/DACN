@@ -1,0 +1,331 @@
+/* ============================
+   GLOBAL
+============================= */
+:root {
+  --main-color: #009afc;
+  --main-color-dark: #007ad1;
+  --price-color: #d0021b;
+  --text-dark: #222;
+  --text-muted: #666;
+  --bg-light: #f5faff;
+}
+
+/* ============================
+   HEADER + SORTING
+============================= */
+.header-shadow-inner {
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e9eef5;
+  padding-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sorting-options {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-label {
+  font-size: 14px;
+  color: #444;
+  font-weight: 500;
+}
+
+.sort-btn {
+  background: #eef4ff;
+  border: 1px solid #d8e4ff;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #333;
+  transition: 0.25s;
+}
+
+.sort-btn:hover {
+  background: #e0edff;
+}
+
+.sort-btn.active {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  color: #fff;
+}
+
+/* ============================
+   FILTER CONTAINER
+============================= */
+.filter-container {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e3e8ef;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding-bottom: 5px;
+}
+
+.filter-section {
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-section:last-child {
+  border-bottom: none;
+}
+
+.filter-title {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* ============================
+   FILTER OPTIONS
+============================= */
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.filter-option input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ============================
+   PRICE FILTER
+============================= */
+.price-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.price-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.price-input-container {
+  position: relative;
+  flex: 1;
+}
+
+.price-input {
+  width: 100%;
+  padding: 8px 26px 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.price-currency {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 12px;
+}
+
+.price-range-container {
+  position: relative;
+  height: 30px;
+}
+
+.price-slider {
+  position: absolute;
+  width: 100%;
+  background: transparent;
+  pointer-events: none;
+  -webkit-appearance: none;
+  z-index: 2;
+}
+
+.price-slider::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  pointer-events: auto;
+  background: var(--main-color);
+  border-radius: 50%;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.price-range-track {
+  height: 5px;
+  border-radius: 5px;
+  position: absolute;
+  width: 100%;
+  top: 12px;
+}
+
+/* ============================
+   FILTER BUTTONS
+============================= */
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.admin-btn-primary {
+  background: var(--main-color);
+  color: #fff;
+}
+
+.admin-btn-primary:hover {
+  background: var(--main-color-dark);
+}
+
+.admin-btn-secondary {
+  background: #e8e8e8;
+}
+
+.admin-btn-secondary:hover {
+  background: #dcdcdc;
+}
+
+.pulse {
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 150, 255, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(0, 150, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 150, 255, 0);
+  }
+}
+
+/* ============================
+   PRODUCT CARD – STYLE ĐIỆN MÁY XANH
+============================= */
+.all-isotope-item .thumb {
+  position: relative;
+  border: 1px solid #e0e6f1;
+  border-radius: 12px 12px 0 0;
+  padding: 10px;
+  background: white;
+  transition: 0.25s;
+}
+
+.all-isotope-item .thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  transition: 0.25s ease;
+}
+
+.all-isotope-item .thumb:hover img {
+  transform: scale(1.04);
+}
+
+.specs-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.93);
+  padding: 15px;
+  opacity: 0;
+  transition: 0.25s;
+  border-radius: 12px;
+}
+
+.thumb:hover .specs-overlay {
+  opacity: 1;
+}
+
+/* PRODUCT INFO */
+.item-details {
+  background: white;
+  border: 1px solid #e0e6f1;
+  border-top: none;
+  padding: 12px;
+  border-radius: 0 0 12px 12px;
+  transition: 0.25s;
+}
+
+.all-isotope-item:hover .item-details {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.item-details h6 a {
+  color: #222;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.price {
+  color: var(--price-color);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.discount-price {
+  color: #777;
+  text-decoration: line-through;
+  font-size: 13px;
+}
+
+.discount-percent {
+  background: #ff4242;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.short-desc {
+  color: #555;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* ============================
+   PAGINATION
+============================= */
+.admin-pagination .page-item .page-link {
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 6px 12px;
+}
+.admin-pagination .active .page-link {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  color: white;
+}
+
+/* ============================
+   RESPONSIVE
+============================= */
+@media (max-width: 991px) {
+  .header-shadow-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

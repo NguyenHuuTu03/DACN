@@ -1,0 +1,125 @@
+/* ==== Trang Thành Công (Minimal Clean UI) ==== */
+.success-page {
+  padding: 40px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-container {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 32px 28px;
+  border: 1px solid #e5e5e5;
+  text-align: center;
+}
+
+/* Icon thành công */
+.success-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+  color: #4caf50;
+}
+
+/* Tiêu đề */
+.success-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* Mô tả */
+.success-message {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Mã đơn hàng */
+.order-id {
+  display: inline-block;
+  background: #f3f3f3;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 22px;
+}
+
+/* ====== Buttons ====== */
+.success-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.success-actions .btn {
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+/* Nút chính */
+.success-actions .btn-primary {
+  background: #1976d2;
+  color: #fff;
+  border: 1px solid #1976d2;
+}
+
+.success-actions .btn-primary:hover {
+  background: #145ba6;
+}
+
+/* Nút phụ */
+.success-actions .btn-outline-secondary {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: #555;
+}
+
+.success-actions .btn-outline-secondary:hover {
+  background: #eee;
+  border-color: #bbb;
+}
+
+/* ====== Coupon (nếu bạn còn dùng) ====== */
+.coupon-form .form-control {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+/* Nút áp dụng */
+.btn-apply-coupon {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-apply-coupon:hover {
+  background: #145ba6;
+}
+
+/* Coupon đã áp dụng */
+.applied-coupon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px dashed #4caf50;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #f5fff5;
+}

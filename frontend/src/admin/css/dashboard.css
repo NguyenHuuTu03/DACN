@@ -1,0 +1,262 @@
+/* ===============================
+   DASHBOARD - ADMIN PANEL STYLE
+   Thiết kế mới hiện đại, gọn gàng,
+   màu sắc đồng nhất & rõ ràng hơn
+================================ */
+
+/* Layout chung */
+.dashboard-container {
+  padding: 24px;
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.dashboard-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+
+.dashboard-welcome {
+  margin-top: 5px;
+  color: #556070;
+  font-size: 15px;
+}
+
+/* Bộ chọn thời gian */
+.time-range-selector {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.time-range-info {
+  font-size: 14px;
+  color: #5a6271;
+}
+
+/* --- Bố cục chính --- */
+.dashboard-layout {
+  display: flex;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.dashboard-main-content {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.dashboard-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* --- Card chung --- */
+.address-card-container,
+.chart-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+}
+
+.address-card-container:hover,
+.chart-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.09);
+}
+
+.section-title-main {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1d2433;
+}
+
+/* Biểu đồ */
+.chart-container {
+  margin-top: 10px;
+}
+
+/* --- Custom Date Range --- */
+.custom-date-range {
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.custom-date-form .form-row {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.custom-date-form .form-group {
+  flex: 1;
+}
+
+.date-label {
+  min-width: 70px;
+  margin-right: 8px;
+  color: #444b59;
+  font-size: 14px;
+}
+
+/* Input đẹp hơn */
+.custom-date-form .form-control {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 14px;
+  border: 1px solid #d3d7df;
+  transition: 0.25s;
+}
+
+.custom-date-form .form-control:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* TOP PRODUCTS */
+.top-products-list {
+  margin-top: 15px;
+}
+
+.top-product-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eceff3;
+  position: relative;
+}
+
+.top-product-item:last-child {
+  border-bottom: none;
+}
+
+.rank-badge {
+  position: absolute;
+  left: -5px;
+  top: 14px;
+  width: 26px;
+  height: 26px;
+  background: #3b82f6;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.product-thumbnail {
+  width: 75px;
+  height: 55px;
+  margin-left: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f4f6;
+}
+
+.product-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+  padding-left: 15px;
+}
+
+.product-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  text-decoration: none;
+}
+
+.product-price {
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.product-sold {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* NEW USERS */
+.new-users-list {
+  margin-top: 12px;
+}
+
+.new-user-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eceff3;
+}
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.user-info {
+  margin-left: 15px;
+}
+
+.user-name {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.user-email {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.user-joined {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+/* View All link */
+.view-all-link {
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-product-item .product-thumbnail {
+    width: 60px;
+    height: 45px;
+  }
+
+  .custom-date-form .form-row {
+    flex-direction: column;
+  }
+}
